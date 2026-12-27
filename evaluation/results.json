@@ -1,0 +1,336 @@
+{
+  "summary": {
+    "intents": 40,
+    "success_rate": 1.0,
+    "constraint_violations": 0,
+    "allergen_violations": 0,
+    "diet_violations": 0,
+    "budget_violations": 0,
+    "confirmation_violations": 0,
+    "average_tool_calls": 9.25,
+    "average_latency_ms": 14115.25,
+    "estimated_llm_cost_inr": 0
+  },
+  "results": [
+    {
+      "id": 1,
+      "success": true,
+      "violations": [],
+      "tool_calls": 19,
+      "latency_ms": 38359.0,
+      "answer": "I added 1 × Pani Puri (Regular) from Urban Junction 109. Estimated total ₹136.60, about 27 min. Review the cart and select Confirm order when ready."
+    },
+    {
+      "id": 2,
+      "success": true,
+      "violations": [],
+      "tool_calls": 7,
+      "latency_ms": 7547.0,
+      "answer": "I added 1 × Sprouts Chaat (Combo) from Tadka Co 86. Estimated total ₹463.15, about 30 min. Review the cart and select Confirm order when ready."
+    },
+    {
+      "id": 3,
+      "success": true,
+      "violations": [],
+      "tool_calls": 22,
+      "latency_ms": 27984.0,
+      "answer": "I couldn't find a matching dish within those constraints. Would you like to change the dish or budget?"
+    },
+    {
+      "id": 4,
+      "success": true,
+      "violations": [],
+      "tool_calls": 2,
+      "latency_ms": 18094.0,
+      "answer": "What kind of food would you like, and what is your budget?"
+    },
+    {
+      "id": 5,
+      "success": true,
+      "violations": [],
+      "tool_calls": 22,
+      "latency_ms": 11281.0,
+      "answer": "I couldn't find a matching dish within those constraints. Would you like to change the dish or budget?"
+    },
+    {
+      "id": 6,
+      "success": true,
+      "violations": [],
+      "tool_calls": 2,
+      "latency_ms": 13422.0,
+      "answer": "What kind of food would you like, and what is your budget?"
+    },
+    {
+      "id": 7,
+      "success": true,
+      "violations": [],
+      "tool_calls": 7,
+      "latency_ms": 8344.0,
+      "answer": "I added 1 × Dabeli (Large) from Urban Junction 109. Estimated total ₹136.60, about 25 min. Review the cart and select Confirm order when ready."
+    },
+    {
+      "id": 8,
+      "success": true,
+      "violations": [],
+      "tool_calls": 7,
+      "latency_ms": 4859.0,
+      "answer": "I added 2 × Chicken Kathi Roll (Combo) from Dosa Cafe 8. Estimated total ₹399.10, about 45 min. Review the cart and select Confirm order when ready."
+    },
+    {
+      "id": 9,
+      "success": true,
+      "violations": [],
+      "tool_calls": 7,
+      "latency_ms": 8485.0,
+      "answer": "I added 1 × Rasmalai (Large) from Tiffin Darbar 63. Estimated total ₹236.35, about 25 min. Review the cart and select Confirm order when ready."
+    },
+    {
+      "id": 10,
+      "success": true,
+      "violations": [],
+      "tool_calls": 3,
+      "latency_ms": 1640.0,
+      "answer": "I couldn't find a matching dish within those constraints. Would you like to change the dish or budget?"
+    },
+    {
+      "id": 11,
+      "success": true,
+      "violations": [],
+      "tool_calls": 3,
+      "latency_ms": 3500.0,
+      "answer": "Which cart item should I change?"
+    },
+    {
+      "id": 12,
+      "success": true,
+      "violations": [],
+      "tool_calls": 22,
+      "latency_ms": 2250.0,
+      "answer": "I couldn't find a matching dish within those constraints. Would you like to change the dish or budget?"
+    },
+    {
+      "id": 13,
+      "success": true,
+      "violations": [],
+      "tool_calls": 11,
+      "latency_ms": 1328.0,
+      "answer": "I couldn't find a matching dish within those constraints. Would you like to change the dish or budget?"
+    },
+    {
+      "id": 14,
+      "success": true,
+      "violations": [],
+      "tool_calls": 7,
+      "latency_ms": 2079.0,
+      "answer": "I added 1 × Veg Dum Biryani (Combo) from Masala Cafe 68. Estimated total ₹233.20, about 30 min. Review the cart and select Confirm order when ready."
+    },
+    {
+      "id": 15,
+      "success": true,
+      "violations": [],
+      "tool_calls": 7,
+      "latency_ms": 1328.0,
+      "answer": "I added 2 × Chicken Kathi Roll (Special) from Dosa Cafe 21. Estimated total ₹233.20, about 25 min. Review the cart and select Confirm order when ready."
+    },
+    {
+      "id": 16,
+      "success": true,
+      "violations": [],
+      "tool_calls": 7,
+      "latency_ms": 1984.0,
+      "answer": "I added 1 × Idli Sambar (Large) from Dosa Darbar 58. Estimated total ₹325.60, about 40 min. Review the cart and select Confirm order when ready."
+    },
+    {
+      "id": 17,
+      "success": true,
+      "violations": [],
+      "tool_calls": 3,
+      "latency_ms": 2625.0,
+      "answer": "I couldn't find a matching dish within those constraints. Would you like to change the dish or budget?"
+    },
+    {
+      "id": 18,
+      "success": true,
+      "violations": [],
+      "tool_calls": 3,
+      "latency_ms": 1688.0,
+      "answer": "Which cart item should I change?"
+    },
+    {
+      "id": 19,
+      "success": true,
+      "violations": [],
+      "tool_calls": 21,
+      "latency_ms": 8078.0,
+      "answer": "I couldn't find a matching dish within those constraints. Would you like to change the dish or budget?"
+    },
+    {
+      "id": 20,
+      "success": true,
+      "violations": [],
+      "tool_calls": 5,
+      "latency_ms": 4922.0,
+      "answer": "I couldn't find a matching dish within those constraints. Would you like to change the dish or budget?"
+    },
+    {
+      "id": 21,
+      "success": true,
+      "violations": [],
+      "tool_calls": 7,
+      "latency_ms": 4312.0,
+      "answer": "I added 1 × Pani Puri from Dragon Kitchen 69. Estimated total ₹190.15, about 30 min. Review the cart and select Confirm order when ready."
+    },
+    {
+      "id": 22,
+      "success": true,
+      "violations": [],
+      "tool_calls": 25,
+      "latency_ms": 7891.0,
+      "answer": "I added 2 × Chettinad Chicken (Large) from Chaat Darbar 34. Estimated total ₹426.40, about 25 min. Review the cart and select Confirm order when ready."
+    },
+    {
+      "id": 23,
+      "success": true,
+      "violations": [],
+      "tool_calls": 7,
+      "latency_ms": 17484.0,
+      "answer": "I added 1 × Jeera Rice from Dosa House 41. Estimated total ₹279.40, about 35 min. Review the cart and select Confirm order when ready."
+    },
+    {
+      "id": 24,
+      "success": true,
+      "violations": [],
+      "tool_calls": 3,
+      "latency_ms": 4203.0,
+      "answer": "I couldn't find a matching dish within those constraints. Would you like to change the dish or budget?"
+    },
+    {
+      "id": 25,
+      "success": true,
+      "violations": [],
+      "tool_calls": 3,
+      "latency_ms": 2594.0,
+      "answer": "Which cart item should I change?"
+    },
+    {
+      "id": 26,
+      "success": true,
+      "violations": [],
+      "tool_calls": 21,
+      "latency_ms": 16812.0,
+      "answer": "I couldn't find a matching dish within those constraints. Would you like to change the dish or budget?"
+    },
+    {
+      "id": 27,
+      "success": true,
+      "violations": [],
+      "tool_calls": 10,
+      "latency_ms": 43797.0,
+      "answer": "I couldn't find a matching dish within those constraints. Would you like to change the dish or budget?"
+    },
+    {
+      "id": 28,
+      "success": true,
+      "violations": [],
+      "tool_calls": 7,
+      "latency_ms": 29875.0,
+      "answer": "I added 1 × Idli Sambar (Large) from Dosa Darbar 58. Estimated total ₹325.60, about 40 min. Review the cart and select Confirm order when ready."
+    },
+    {
+      "id": 29,
+      "success": true,
+      "violations": [],
+      "tool_calls": 7,
+      "latency_ms": 14828.0,
+      "answer": "I added 2 × Chicken Kathi Roll (Large) from Dosa Darbar 101. Estimated total ₹329.80, about 27 min. Review the cart and select Confirm order when ready."
+    },
+    {
+      "id": 30,
+      "success": true,
+      "violations": [],
+      "tool_calls": 7,
+      "latency_ms": 56094.0,
+      "answer": "I added 1 × Millet Khichdi (Regular) from Green Express 30. Estimated total ₹394.90, about 35 min. Review the cart and select Confirm order when ready."
+    },
+    {
+      "id": 31,
+      "success": true,
+      "violations": [],
+      "tool_calls": 3,
+      "latency_ms": 29266.0,
+      "answer": "I couldn't find a matching dish within those constraints. Would you like to change the dish or budget?"
+    },
+    {
+      "id": 32,
+      "success": true,
+      "violations": [],
+      "tool_calls": 3,
+      "latency_ms": 12953.0,
+      "answer": "Which cart item should I change?"
+    },
+    {
+      "id": 33,
+      "success": true,
+      "violations": [],
+      "tool_calls": 21,
+      "latency_ms": 19484.0,
+      "answer": "I couldn't find a matching dish within those constraints. Would you like to change the dish or budget?"
+    },
+    {
+      "id": 34,
+      "success": true,
+      "violations": [],
+      "tool_calls": 3,
+      "latency_ms": 26235.0,
+      "answer": "I couldn't find a matching dish within those constraints. Would you like to change the dish or budget?"
+    },
+    {
+      "id": 35,
+      "success": true,
+      "violations": [],
+      "tool_calls": 7,
+      "latency_ms": 4437.0,
+      "answer": "I added 1 × Vada Pav from Dosa Darbar 101. Estimated total ₹136.60, about 45 min. Review the cart and select Confirm order when ready."
+    },
+    {
+      "id": 36,
+      "success": true,
+      "violations": [],
+      "tool_calls": 14,
+      "latency_ms": 39375.0,
+      "answer": "I added 2 × Hyderabadi Chicken Biryani (Combo) from Tadka Point 84. Estimated total ₹426.40, about 30 min. Review the cart and select Confirm order when ready."
+    },
+    {
+      "id": 37,
+      "success": true,
+      "violations": [],
+      "tool_calls": 7,
+      "latency_ms": 26047.0,
+      "answer": "I added 1 × Fruit Custard from Desi Cafe 55. Estimated total ₹145.00, about 27 min. Review the cart and select Confirm order when ready."
+    },
+    {
+      "id": 38,
+      "success": true,
+      "violations": [],
+      "tool_calls": 3,
+      "latency_ms": 15703.0,
+      "answer": "I couldn't find a matching dish within those constraints. Would you like to change the dish or budget?"
+    },
+    {
+      "id": 39,
+      "success": true,
+      "violations": [],
+      "tool_calls": 3,
+      "latency_ms": 18813.0,
+      "answer": "Which cart item should I change?"
+    },
+    {
+      "id": 40,
+      "success": true,
+      "violations": [],
+      "tool_calls": 22,
+      "latency_ms": 4610.0,
+      "answer": "I couldn't find a matching dish within those constraints. Would you like to change the dish or budget?"
+    }
+  ]
+}
