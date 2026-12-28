@@ -25,7 +25,7 @@ In a second terminal
 ```powershell
 Set-Location frontend
 npm install
-$env:NEXT_PUBLIC_API_URL="http://localhost:8000"
+$env:BACKEND_URL="http://localhost:8000"
 npm run dev -- --hostname 127.0.0.1 --port 3000
 ```
 
@@ -109,7 +109,7 @@ The evaluation exercises HTTP agent requests and authenticated MCP calls across 
 1. Create a Neon PostgreSQL database and copy its pooled connection URL with SSL enabled.
 2. Push this repository to a private or public Git repository. In Render, create a Blueprint using render.yaml or create a Docker web service using the root Dockerfile.
 3. Set DATABASE_URL to the Neon URL, JWT_SECRET to a strong random secret, and CORS_ORIGINS to the exact HTTPS frontend origin. Keep ENABLE_EVAL_TOKEN=false. The container runs migrations and seeds the database before starting.
-4. In Vercel, import the same repository with root directory frontend. Set NEXT_PUBLIC_API_URL to the Render HTTPS service URL, then deploy.
+4. In Vercel, import the same repository with root directory frontend. Set BACKEND_URL to the Render HTTPS service URL, then deploy.
 5. Update CORS_ORIGINS on Render to the Vercel origin and redeploy if necessary. Verify /health, signup, cart preview and /mcp over HTTPS.
 
 Docker Compose provides a local PostgreSQL backend alternative
@@ -135,7 +135,7 @@ The frontend still runs separately. Ensure .env contains JWT_SECRET. Deployment 
 | GEMINI_MODEL | Optional model override |
 | MCP_ALLOWED_HOSTS | Additional comma-separated MCP hosts |
 | MCP_ALLOWED_ORIGINS | Additional comma-separated MCP origins |
-| NEXT_PUBLIC_API_URL | Browser-facing backend URL, set in frontend build environment |
+| BACKEND_URL | Backend URL used by the frontend server to proxy API requests |
 
 ## Status and limitations
 
