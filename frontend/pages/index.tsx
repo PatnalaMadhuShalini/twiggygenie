@@ -8,7 +8,7 @@ type Preview={confirmation_id:string;cart:Cart;requires_extra_confirmation:boole
 type Order={id:string;status:string;total:number;eta:number;events:{status:string;at:string}[]};
 type Msg={role:string;text:string};
 type Profile={diet:string;allergens:string[];city:string;budget:number;address?:{address:string}};
-const API=process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";
+const API="";
 const blank:Cart={items:[],subtotal:0,delivery_fee:0,taxes:0,total:0,eta:0};
 const money=(v:number)=>"₹"+v.toFixed(2);
 function Brand(){return <span className="brand"><span className="brandmark"><ChefHat size={23}/></span><span>Twiggy <b>Genie</b></span></span>}
